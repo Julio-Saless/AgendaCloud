@@ -102,19 +102,6 @@ Listar	Agenda.objects.all()
 Editar	Agenda.objects.get(id=id)
 Excluir	contato.delete()
 
-🔹 Tela de Login
-
-<img width="981" height="672" alt="image" src="https://github.com/user-attachments/assets/c1fe2a1b-ec59-45a9-ab28-6fc7b84bd42c" />
-
-
-🔹 Lista de Contatos
-
-<img width="1133" height="554" alt="image" src="https://github.com/user-attachments/assets/c3fe37b4-024b-4ddb-91c3-6eae81ae6db1" />
-
-
-🔹 Formulário de Edição
-
-<img width="790" height="771" alt="image" src="https://github.com/user-attachments/assets/0a47143c-5e2e-45d9-bb32-7920fff49799" />
 
 
 📝 Licença
