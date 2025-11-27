@@ -45,6 +45,8 @@ Listas separadas para edição e exclusão
 
 Formulários responsivos com layout moderno
 
+Gerar Relatório
+
 ✔ Interface Moderna
 
 Cards centralizados
@@ -56,6 +58,8 @@ Botões estilizados
 Tabelas responsivas
 
 Ícones FontAwesome
+
+Filtros digitaveis
 
 
 🎯 Objetivo do Projeto
